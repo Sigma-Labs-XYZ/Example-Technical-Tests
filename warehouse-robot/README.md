@@ -6,7 +6,13 @@ For convenience the robot moves along a grid in the roof of the warehouse and we
 
 All of the commands to the robot consist of a single capital letter and different commands are delineated by whitespace.
 
-## Part One
+## Part one
+
+Create a way to visually represent the full warehouse and robot in the terminal.
+
+The robot always starts in the South-West corner.
+
+## Part two
 
 The robot should accept the following commands:
 
@@ -19,7 +25,7 @@ The robot should accept the following commands:
 
 The command sequence: "N E S W" will move the robot in a full square, returning it to where it started.
 
-If the robot starts in the south-west corner of the warehouse then the following commands will move it to the middle of the warehouse.
+If the robot starts in the south-west corner of the warehouse (as always) then the following commands will move it to the middle of the warehouse.
 
 "N E N E N E N E"
 
@@ -28,7 +34,7 @@ If the robot starts in the south-west corner of the warehouse then the following
 * Create a way to send a series of commands to the robot
 * Make sure that the robot doesn't try to move outside the warehouse
 
-## Part two
+## Part three
 
 The robot is equipped with a lifting claw which can be used to move crates around the warehouse. We track the locations of all the crates in the warehouse.
 
@@ -45,7 +51,7 @@ There are some rules about moving crates:
 * The robot should not lift a crate if there is not one present
 * The robot should not drop a crate on another crate!
 
-## Part three
+## Part four
 
 We have expanded the robot's grid system to include diagonal tracks. Modify the robot's movement so that it can take advantage of the new diagonals. We don't want to change all the movement programmes though so don't change the syntax of the commands we send.
 
